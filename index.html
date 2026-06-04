@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Solar Saver</title>
+  <style>
+    body {
+      font-family: Arial;
+      margin: 0;
+      background: #f5f5f5;
+    }
+
+    header {
+      background: #ffb300;
+      color: black;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 15px;
+      text-decoration: none;
+    }
+
+    section {
+      padding: 20px;
+      background: white;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    .btn {
+      background: green;
+      color: white;
+      padding: 10px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 10px;
+      background: #222;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Solar Saver</h1>
+  <p>Save Energy. Save Money. Save Earth.</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#calculator">Calculator</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+  <h2>Welcome</h2>
+  <p>We help you improve solar panel efficiency and reduce electricity bills.</p>
+</section>
+
+<section id="about">
+  <h2>About Solar Energy</h2>
+  <p>Solar energy is clean and renewable. Dirty panels can reduce efficiency by up to 30%.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Solar Panel Cleaning</li>
+    <li>System Inspection</li>
+    <li>Maintenance Support</li>
+  </ul>
+</section>
+
+<section id="calculator">
+  <h2>Energy Savings Calculator</h2>
+
+  <input id="bill" placeholder="Monthly Electricity Bill (PKR)">
+  <br><br>
+
+  <button class="btn" onclick="calculate()">Calculate Savings</button>
+
+  <p id="result"></p>
+</section>
+
+<script>
+function calculate() {
+  let bill = document.getElementById("bill").value;
+  let savings = bill * 0.25;
+  document.getElementById("result").innerText =
+    "Estimated Savings after cleaning: PKR " + savings;
+}
+</script>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: info@solarsaver.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Solar Saver</p>
+</footer>
+
+</body>
+</html>
